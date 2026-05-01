@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.tidal-session.json
+.venv/
+venv/
+.DS_Store
